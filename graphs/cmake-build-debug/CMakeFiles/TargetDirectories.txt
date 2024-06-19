@@ -1,0 +1,3 @@
+/Users/martad/Desktop/studia/2. sem/algorithms/graphs/cmake-build-debug/CMakeFiles/graphs.dir
+/Users/martad/Desktop/studia/2. sem/algorithms/graphs/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/martad/Desktop/studia/2. sem/algorithms/graphs/cmake-build-debug/CMakeFiles/rebuild_cache.dir
