@@ -1,3 +1,0 @@
-/Users/martad/Desktop/studia/2. sem/algorithms/algoProj1/cmake-build-debug/CMakeFiles/algoProj1.dir
-/Users/martad/Desktop/studia/2. sem/algorithms/algoProj1/cmake-build-debug/CMakeFiles/edit_cache.dir
-/Users/martad/Desktop/studia/2. sem/algorithms/algoProj1/cmake-build-debug/CMakeFiles/rebuild_cache.dir
